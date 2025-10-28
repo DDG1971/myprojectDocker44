@@ -1,0 +1,37 @@
+# Laravel
+.env
+.env.backup
+.env.production
+.env.local
+.env.testing
+/vendor
+/node_modules
+/storage/*.key
+/storage/pail
+/public/storage
+/public/build
+/public/hot
+
+# Logs & Cache
+*.log
+*.pid
+*.sock
+*.db
+.phpunit.result.cache
+/.phpunit.cache
+
+# IDEs & Tools
+/.idea
+/.vscode
+/.fleet
+.phpactor.json
+/.nova
+/.zed
+Thumbs.db
+.DS_Store
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Docker artifacts
+docker-compose.override.yml
